@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Archivo: calendar.css o en tu styles.css */
+
+.react-calendar {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border: none;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.react-calendar__navigation button {
+  background: none;
+  border: none;
+  color: #1f2937;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  transition: background 0.2s;
+}
+
+.react-calendar__navigation button:hover {
+  background: #f3f4f6;
+  border-radius: 0.5rem;
+}
+
+.react-calendar__tile {
+  padding: 0.75rem 0;
+  border-radius: 9999px;
+  transition: all 0.2s;
+}
+
+.react-calendar__tile--now {
+  background: #facc15 !important;
+  color: black !important;
+}
+
+.react-calendar__tile--active {
+  background: #4ade80 !important;
+  color: white !important;
+}
+
+.react-calendar__tile--hover:hover {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+/* 🟢 Día completado (lo controlas con tileClassName) */
+.habit-day-completed {
+  background: #22c55e;
+  color: white;
+  border-radius: 9999px;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+.habit-day-completed:hover {
+  background: #16a34a;
+}
